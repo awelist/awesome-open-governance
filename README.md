@@ -28,6 +28,7 @@ A curated list of high-quality tools, platforms, datasets, and organizations pro
 - [Follow the Money](https://followthemoney.org/) – Investigations and data on political and corporate influence.
 - [Transparency International](https://www.transparency.org/) – Global movement against corruption and for accountability.
 - [Open Contracting Partnership](https://www.open-contracting.org/) – Open data standards and tools for public procurement transparency.
+- [CivicHalls Bill Tracker](https://civichalls.com/bills/) – Tracks bills in 9 national legislatures, showing who introduced each bill, the responsible ministry and whether it became law.
 
 ## Civic Tech Platforms
 
