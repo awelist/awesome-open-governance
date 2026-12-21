@@ -43,6 +43,7 @@ A curated list of high-quality tools, platforms, datasets, and organizations pro
 - [UN Data](https://data.un.org/) – Access data compiled through the United Nations.
 - [OECD Data](https://data.oecd.org/) – Economic and social data from the Organisation for Economic Co-operation and Development.
 - [Global Law](https://github.com/lexifina/global-law) – Open, CC0 git histories of the law of 208 jurisdictions, each change a commit dated the day it took effect.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open public-health directory covering 134,700+ Vietnam healthcare & 5,900+ BHYT facilities, localized methodology documentation across 15 languages, and a read-only Model Context Protocol server (CC-BY-4.0, educational/Zero-PHI).
 
 ## Government APIs
 
