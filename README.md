@@ -28,6 +28,7 @@ A curated list of high-quality tools, platforms, datasets, and organizations pro
 - [Follow the Money](https://followthemoney.org/) – Investigations and data on political and corporate influence.
 - [Transparency International](https://www.transparency.org/) – Global movement against corruption and for accountability.
 - [Open Contracting Partnership](https://www.open-contracting.org/) – Open data standards and tools for public procurement transparency.
+- [CJP Archive](https://cjparchive.site/) – Open dataset of 299 sourced corruption and accountability cases in India since 2014, linked to court orders, audit reports and news reports.
 
 ## Civic Tech Platforms
 
