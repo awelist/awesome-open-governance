@@ -26,6 +26,7 @@ A curated list of high-quality tools, platforms, datasets, and organizations pro
 
 - [OpenCorporates](https://opencorporates.com/) – The largest open database of companies in the world.
 - [Follow the Money](https://followthemoney.org/) – Investigations and data on political and corporate influence.
+- [Local Gov Audit Kit](https://github.com/TaxDollarWatch/local-gov-audit-kit) – MIT-licensed toolkit for citizens and AI agents auditing local government spending with public records, request templates, and reproducible Python checks.
 - [Transparency International](https://www.transparency.org/) – Global movement against corruption and for accountability.
 - [Open Contracting Partnership](https://www.open-contracting.org/) – Open data standards and tools for public procurement transparency.
 
