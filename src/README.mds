@@ -1,41 +1,71 @@
-doc "Awesome Name" {
+doc "Awesome Open Governance" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > Projects, platforms, and APIs for transparency, civic tech, and global governance.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | A curated list of high-quality tools, platforms, datasets, and organizations promoting open governance, transparency, civic participation, and accountability in public institutions.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Transparency & Accountability" {
+    | - [OpenCorporates](https://opencorporates.com/) – The largest open database of companies in the world.
+    | - [Follow the Money](https://followthemoney.org/) – Investigations and data on political and corporate influence.
+    | - [Transparency International](https://www.transparency.org/) – Global movement against corruption and for accountability.
+    | - [Open Contracting Partnership](https://www.open-contracting.org/) – Open data standards and tools for public procurement transparency.
+    | - [CivicHalls Bill Tracker](https://civichalls.com/bills/) – Tracks bills in 9 national legislatures, showing who introduced each bill, the responsible ministry and whether it became law.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Civic Tech Platforms" {
+    | - [Decidim](https://decidim.org/) – Open-source participatory democracy platform.
+    | - [Consul Project](https://consulproject.org/en/) – Free software for citizen participation.
+    | - [FixMyStreet](https://www.fixmystreet.com/) – Report local problems like potholes and broken lights.
+    | - [OpenStates](https://openstates.org/) – Discover and track legislation across US states.
+  }
+
+  section "Global Governance & Open Data" {
+    | - [World Bank Open Data](https://data.worldbank.org/) – Free and open access to global development data.
+    | - [Open Data for Development (OD4D)](https://od4d.net/) – A global network promoting open data for sustainable development.
+    | - [UN Data](https://data.un.org/) – Access data compiled through the United Nations.
+    | - [OECD Data](https://data.oecd.org/) – Economic and social data from the Organisation for Economic Co-operation and Development.
+    | - [Global Law](https://github.com/lexifina/global-law) – Open, CC0 git histories of the law of 208 jurisdictions, each change a commit dated the day it took effect.
+  }
+
+  section "Government APIs" {
+    | - [USA.gov API](https://www.usa.gov/developer) – Access to U.S. government data and services.
+    | - [UK Government API Catalogue](https://api.gov.uk/) – Central directory of APIs for UK public services.
+    | - [EU Open Data Portal](https://data.europa.eu/en) – API and datasets from EU institutions.
+    | - [Canada Open Government Portal](https://open.canada.ca/en/open-data) – Government of Canada's open data and APIs.
+  }
+
+  section "Research & Advocacy" {
+    | - [The GovLab](https://thegovlab.org/) – Research on how to use technology and data for better governance.
+    | - [Sunlight Foundation (archived)](https://sunlightfoundation.com/) – Historical resources on government transparency and accountability.
+    | - [MySociety Research](https://www.mysociety.org/research/) – Civic tech research to inform practice and policy.
+    | - [Civic Hall](https://civichall.org/) – Collaborative community for civic tech and social good.
+  }
+
+  section "Community & Networks" {
+    | - [Code for All](https://codeforall.org/) – International network of civic tech organizations.
+    | - [Open Government Partnership (OGP)](https://www.opengovpartnership.org/) – Coalition of governments and civil society for transparent, participatory, inclusive governance.
+    | - [Open Knowledge Foundation](https://okfn.org/) – Promotes openness in government, research, and culture.
+    | - [Civic Tech Field Guide](https://civictech.guide/) – A crowdsourced collection of civic tech tools and projects.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Civic Tech](https://github.com/brandonhimpfen/awesome-civic-tech)**
+    | - **[Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data)**
+    | - **[Awesome Political Science](https://github.com/brandonhimpfen/awesome-political-science)**
+    | - **[Awesome Human Rights](https://github.com/brandonhimpfen/awesome-human-rights)**
+    | - **[Awesome Journalism](https://github.com/brandonhimpfen/awesome-journalism)**
   }
 
   section "Contribute" {
@@ -45,17 +75,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
